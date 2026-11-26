@@ -33,6 +33,8 @@ worker runs locally on your PC.
 
 ## The editor
 
+See the [Editor tutorial](Editor-Tutorial) for layout, shortcuts and the review workflow.
+
 - Top: game-style preview. Middle: piano roll with notes over the singer's pitch curve
   (orange), the heard words (grey) and the vocal waveform. Red areas mark review spots.
 - **Issues tab**: machine-flagged problems (uncertain lines, pitch disagreements from the

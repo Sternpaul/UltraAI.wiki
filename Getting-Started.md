@@ -16,6 +16,6 @@ The fastest way to a singable song:
 The library folder is a normal UltraStar Deluxe song folder — point USDX at it and sing.
 Every save is kept as a version (restore via *Versions* on the song card).
 
-Next: [Studio](Studio) for the editor in detail · [Configuration](Configuration) for all
+Next: [Editor tutorial](Editor-Tutorial) — layout, shortcuts, review workflow · [Studio](Studio) for setup in detail · [Configuration](Configuration) for all
 settings · [Troubleshooting](Troubleshooting) if YouTube rate-limits you (set a cookies file
 in Settings).

@@ -8,6 +8,7 @@ places where the machine is unsure, and **UltraAI Studio** takes you straight th
 them. Inspired by [UltraSinger](https://github.com/rakuri255/UltraSinger).
 
 - **New here? [Getting started](Getting-Started) in 3 steps.**
+- [Editor tutorial](Editor-Tutorial) — the review UI, shortcuts and workflow
 - Install the Studio from the [latest release](https://github.com/Sternpaul/UltraAI/releases/latest) — see [Studio](Studio)
 - Or run the pipeline from the [command line](CLI) — [Configuration](Configuration) lists every `ULTRAAI_*` setting
 - How it works, stage by stage: [Pipeline](Pipeline)
