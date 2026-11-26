@@ -5,10 +5,10 @@ The fastest way to a singable song:
 1. **Install UltraAI Studio** — download the installer from the
    [latest release](https://github.com/Sternpaul/UltraAI/releases/latest) and run it
    (per-user install, no admin rights; on Windows "unknown publisher" → *More info → Run anyway*).
-2. **Point it at a folder and a worker** — Settings → choose an empty *song library* folder.
-   For processing you need a Linux machine with Python ≥ 3.11 + ffmpeg reachable over SSH
-   (enter `user@server`, *Test connection*), or run the worker on the same PC. No GPU needed —
-   expect ~10 minutes per song on CPU.
+2. **Pick a folder, that's it** — Settings → choose an empty *song library* folder.
+   Processing then runs **on this computer** ("On this computer" mode) — no server, no GPU
+   needed, expect ~10 minutes per song on a CPU. If you have a faster machine, you can
+   *optionally* point Settings at a Linux box over SSH ("On my server via SSH") to speed it up.
 3. **Add a song** — paste a YouTube link or drop an audio file. When it is done, the song
    opens for review: red spots are where the machine is unsure, `Tab` or the ⇥ button jumps
    to each one, fix them by dragging notes, and the file saves automatically.
