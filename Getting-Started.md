@@ -1,0 +1,21 @@
+# Getting started
+
+The fastest way to a singable song:
+
+1. **Install UltraAI Studio** — download the installer from the
+   [latest release](https://github.com/Sternpaul/UltraAI/releases/latest) and run it
+   (per-user install, no admin rights; on Windows "unknown publisher" → *More info → Run anyway*).
+2. **Point it at a folder and a worker** — Settings → choose an empty *song library* folder.
+   For processing you need a Linux machine with Python ≥ 3.11 + ffmpeg reachable over SSH
+   (enter `user@server`, *Test connection*), or run the worker on the same PC. No GPU needed —
+   expect ~10 minutes per song on CPU.
+3. **Add a song** — paste a YouTube link or drop an audio file. When it is done, the song
+   opens for review: red spots are where the machine is unsure, `Tab` or the ⇥ button jumps
+   to each one, fix them by dragging notes, and the file saves automatically.
+
+The library folder is a normal UltraStar Deluxe song folder — point USDX at it and sing.
+Every save is kept as a version (restore via *Versions* on the song card).
+
+Next: [Studio](Studio) for the editor in detail · [Configuration](Configuration) for all
+settings · [Troubleshooting](Troubleshooting) if YouTube rate-limits you (set a cookies file
+in Settings).
